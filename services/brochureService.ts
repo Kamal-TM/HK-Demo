@@ -12,6 +12,7 @@ function normalizeDate(value: unknown) {
     return value;
   }
 
+  
   if (typeof value === "string") {
     return new Date(value);
   }
