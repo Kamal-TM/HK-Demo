@@ -1,0 +1,62 @@
+.phone-input .PhoneInputInput {
+    @apply flex-grow p-0 border-0;
+    outline: none;
+}
+
+.phone-input .PhoneInputCountry {
+    @apply relative self-stretch flex items-center;
+}
+
+.phone-input .PhoneInputCountrySelect {
+    @apply px-3 py-0 border-0 border-r border-gray-300 bg-white cursor-pointer;
+    min-width: 110px;
+    font-size: 16px;
+    outline: none;
+}
+
+/* Dropdown menu styling */
+.phone-input .PhoneInputCountrySelect {
+    border-radius: 0.5rem 0 0 0.5rem;
+}
+
+.phone-input .PhoneInputCountrySelect::-webkit-scrollbar {
+    width: 8px;
+}
+
+.phone-input .PhoneInputCountrySelect::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 1rem;
+}
+
+.phone-input .PhoneInputCountrySelect::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 1rem;
+}
+
+.phone-input .PhoneInputCountrySelect::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.phone-input .PhoneInputCountrySelect:focus {
+    @apply border-green-500;
+    box-shadow: 0 0 0 1px rgb(22 163 74);
+}
+
+.phone-input .PhoneInputCountryIcon {
+    @apply mr-2;
+    font-size: 20px;
+}
+
+.phone-input {
+    @apply flex items-center;
+}
+
+.phone-input:focus-within {
+    @apply ring-green-500 border-green-500;
+    box-shadow: 0 0 0 1px rgb(22 163 74);
+}
+
+/* Error state */
+.phone-input-error {
+    @apply border-red-500;
+}
